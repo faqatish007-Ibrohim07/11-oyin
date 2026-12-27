@@ -15,4 +15,5 @@ while True:
         print("Kichikroq son ayting.")
     else:
         print("To'g'ri topdingiz!")
+        print(random.choice(["Barakalla!", "Ajoyib!", "Zo'r!", "Qoyil!", "A'lo!"]))
         break
