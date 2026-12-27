@@ -1,7 +1,7 @@
 import random
 
 son = random.randint(1, 100)
-print("Salom! Men 1 dan 100 gacha son o'yladim.")
+print("Xush kelibsiz! Men 1 dan 100 gacha son o'yladim.")
 
 while True:
     javob = input("Sonni toping: ")
