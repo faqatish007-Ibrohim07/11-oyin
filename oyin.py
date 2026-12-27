@@ -1,0 +1,18 @@
+import random
+
+son = random.randint(1, 100)
+print("Salom! Men 1 dan 100 gacha son o'yladim.")
+
+while True:
+    javob = input("Sonni toping: ")
+    if not javob.isdigit():
+        print("Faqat son kiriting.")
+        continue
+    taxmin = int(javob)
+    if taxmin < son:
+        print("Kattaroq son ayting.")
+    elif taxmin > son:
+        print("Kichikroq son ayting.")
+    else:
+        print("To'g'ri topdingiz!")
+        break
